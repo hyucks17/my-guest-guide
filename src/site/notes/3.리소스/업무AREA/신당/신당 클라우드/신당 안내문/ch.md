@@ -45,7 +45,7 @@
 
 
 - **韩文地址**: 서울시 중구 청구로16길 9
-- **英文地址**: 9 Cheonggu-ro 16-gil, Jung-gu, Seoul, Republic of Korea
+- **英文地址**: Seoul Jung-gu Cheonggu-ro 16-gil 9
 - **邮政编码**: 04613
 
 > [!tip] **地图链接**
@@ -93,7 +93,7 @@
 
 ### 🗺️ 胡同小路详细图文指引
 
-![지도1 추가.png\|670](/img/user/%EC%A7%80%EB%8F%841%20%EC%B6%94%EA%B0%80.png)
+![지도1 추가.png\|670](/img/user/z.attachmetns/%EC%A7%80%EB%8F%841%20%EC%B6%94%EA%B0%80.png)
 
 ![길찾는지도.jpg\|673](/img/user/z.attachmetns/%EA%B8%B8%EC%B0%BE%EB%8A%94%EC%A7%80%EB%8F%84.jpg)
 ![대문샷.png\|671](/img/user/z.attachmetns/%EB%8C%80%EB%AC%B8%EC%83%B7.png)

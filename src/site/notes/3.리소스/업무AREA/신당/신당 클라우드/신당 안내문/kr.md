@@ -48,7 +48,7 @@
 *번역 기능을 끄시면 정확한 한국어 주소를 확인하실 수 있습니다.*
 
 - **한국어 주소**: 서울시 중구 청구로16길 9
-- **English Address**: 9 Cheonggu-ro 16-gil, Jung-gu, Seoul, Republic of Korea
+- **English Address**: Seoul Jung-gu Cheonggu-ro 16-gil 9
 - **우편번호 (Zip code)**: 04613
 
 > [!tip] **지도 앱 바로가기**
@@ -101,7 +101,7 @@
 > - 📍 [구글 맵 (Google Maps)](https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%9A%B8%EC%8B%9C+%EC%A4%91%EA%B5%AC+%EC%B2%AD%EA%B5%AC%EB%A1%9C16%EA%B8%B8+9) 
 > - 📍 [네이버 지도 (Naver Map)](https://naver.me/5GcSyv50)
 
-![지도1 추가.png\|670](/img/user/%EC%A7%80%EB%8F%841%20%EC%B6%94%EA%B0%80.png)
+![지도1 추가.png\|670](/img/user/z.attachmetns/%EC%A7%80%EB%8F%841%20%EC%B6%94%EA%B0%80.png)
 
 ![길찾는지도.jpg\|673](/img/user/z.attachmetns/%EA%B8%B8%EC%B0%BE%EB%8A%94%EC%A7%80%EB%8F%84.jpg)
 ![대문샷.png\|671](/img/user/z.attachmetns/%EB%8C%80%EB%AC%B8%EC%83%B7.png)
